@@ -1,6 +1,6 @@
 import styles from './FullScreenMessage.module.scss'
 import classNames from 'classnames/bind'
-import { FaHeart, FaExclamationTriangle } from 'react-icons/fa6' // 에러용 아이콘 추가
+import { FaHeart, FaTriangleExclamation } from 'react-icons/fa6' // 에러용 아이콘 추가
 
 const cx = classNames.bind(styles)
 
@@ -25,7 +25,7 @@ function Heart() {
 function ErrorMessage() {
   return (
     <div className={cx('error')}>
-      <FaExclamationTriangle color="#f0932b" size={50} />
+      <FaTriangleExclamation color="#f0932b" size={50} />
       <div className={cx('text')}>
         에러가 발생했습니다.
         <br />
