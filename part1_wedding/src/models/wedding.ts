@@ -1,6 +1,7 @@
 export interface Wedding {
     id: number;
     date: string;
+    location: string;
     message: {
         intro: string;
         invitation: string;

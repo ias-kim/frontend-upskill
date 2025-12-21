@@ -8,6 +8,8 @@ import Heading from './components/sections/Heading'
 import Video
  from './components/sections/Video'
 import ImageGallery from './components/sections/ImageGallery'
+import Intro from './components/sections/Intro'
+import Invitation from './components/sections/Invitation'
 const cx = classNames.bind(styles)
 
 function App() {
@@ -46,10 +48,12 @@ function App() {
   if (wedding === null) {
     return null
   }
-  const { date, galleryImages } = wedding
+  const { date, galleryImages, groom, bride, location, message: {intro, invitation} } = wedding
   return <div className={cx('container')}>
     <Heading date={date}/>
     <Video/>
+    <Intro groomName={groom.name} brideName={bride.name} locationName={location} date={date} message={intro}/>
+    <Invitation message={invitation}/>
     <ImageGallery images={galleryImages}/>
     {JSON.stringify(wedding)}
     </div>
