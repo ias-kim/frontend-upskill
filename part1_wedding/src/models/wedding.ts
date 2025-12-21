@@ -27,6 +27,7 @@ export interface Location {
 export interface Account {
     bankName: string;
     accountNumber: string;
+    kakapayLink?: string;
 }
 
 export interface Person {
