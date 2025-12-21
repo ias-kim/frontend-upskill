@@ -8,7 +8,7 @@ import 'react-day-picker/dist/style.css';
 import styles from './Calendar.module.scss'
 
 const cx = classNames.bind(styles)
-
+3
 const css = `
     .rdp-caption {
         display: none;
@@ -34,19 +34,28 @@ const css = `
 function Calendar({ date }: { date:string }) {
     const weddingDate = parseISO(date)
     return (
-        <Section 
-            title={}>
-           
-
-            <div className={cx('warp-clander')}>
-                <style>{css}</style>
-                <DayPicker 
-                locale={ko}
-                month={weddingDate}
-                selectedDate={weddingDate} 
-                formatters={{formatCaption: () => '' }}/>
-            </div>
-        </Section>
+      <Section
+        title={
+          <div className={cx('wrap-header')}>
+            <span className={cx('txt-date')}>
+              {format(weddingDate, 'yyyy.MM.dd')}
+            </span>
+            <span className={cx('txt-time')}>
+              {format(weddingDate, 'aaa h시 eee', { locale: ko })}
+            </span>
+          </div>
+        }
+      >
+        <div className={cx('warp-clander')}>
+          <style>{css}</style>
+          <DayPicker
+            locale={ko}
+            month={weddingDate}
+            selectedDate={weddingDate}
+            formatters={{ formatCaption: () => '' }}
+          />
+        </div>
+      </Section>
     )
 }
 
