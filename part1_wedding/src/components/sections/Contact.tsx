@@ -69,7 +69,9 @@ function ContactInfo({ name, account, phoneNumber }: Person) {
           <li>
             <CopyToClipboard
             text={`${account.bankName} ${account.accountNumber}`}
-            onCopy={()}
+            onCopy={()=> {
+                alert("복사가 완료되었습니다!")
+            }}
             >
               <button className={cx('button')}>복사</button>
             </CopyToClipboard>
