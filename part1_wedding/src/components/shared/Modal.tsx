@@ -39,7 +39,7 @@ function Modal({
             </div>
             {body}
             <div className={cx('wrap-buttons')}>
-              <button onClick={}>{leftButtonLabel}</button>
+              <button onClick={onLeftButtonClick}>{leftButtonLabel}</button>
               <button onClick={onRightButtonClick}>{rightButtonLabel}</button>
             </div>
           </div>

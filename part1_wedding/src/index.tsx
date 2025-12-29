@@ -9,8 +9,9 @@ import './scss/global.scss'
 const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement)
 root.render(
   <React.StrictMode>
-    <ModalContext></ModalContext>
-    <App />
+    <ModalContext>
+      <App />
+    </ModalContext>
   </React.StrictMode>,
 )
 

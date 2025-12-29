@@ -46,6 +46,7 @@ function AttendCountModal({ wedding }: {wedding: Wedding}) {
                 }
             })
             localStorage.setItem('@have-seen-modal', 'true')
+            close()
           },
         })
 
